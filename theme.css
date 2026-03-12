@@ -1,0 +1,211 @@
+:root {
+  /* ---- Colors (RGB components, no hex) ---- */
+  --sds-color-background-brand-default: 44 44 44;
+  --sds-color-background-brand-hover: 30 30 30;
+  --sds-color-background-brand-secondary: 230 230 230;
+  --sds-color-background-brand-secondary-hover: 217 217 217;
+  --sds-color-background-brand-tertiary: 245 245 245;
+  --sds-color-background-danger-default: 236 34 31;
+  --sds-color-background-danger-hover: 192 15 12;
+  --sds-color-background-danger-secondary: 253 211 208;
+  --sds-color-background-danger-secondary-hover: 252 179 173;
+  --sds-color-background-danger-tertiary: 254 233 231;
+  --sds-color-background-danger-tertiary-hover: 253 211 208;
+  --sds-color-background-default-default: 255 255 255;
+  --sds-color-background-default-default-hover: 245 245 245;
+  --sds-color-background-default-secondary: 245 245 245;
+  --sds-color-background-default-secondary-hover: 230 230 230;
+  --sds-color-background-default-tertiary: 217 217 217;
+  --sds-color-background-default-tertiary-hover: 179 179 179;
+  --sds-color-background-disabled-default: 217 217 217;
+  --sds-color-background-neutral-default: 90 90 90;
+  --sds-color-background-neutral-hover: 67 67 67;
+  --sds-color-background-neutral-secondary: 205 205 205;
+  --sds-color-background-neutral-secondary-hover: 178 178 178;
+  --sds-color-background-neutral-tertiary: 227 227 227;
+  --sds-color-background-neutral-tertiary-hover: 205 205 205;
+  --sds-color-background-positive-default: 20 174 92;
+  --sds-color-background-positive-hover: 0 153 81;
+  --sds-color-background-positive-secondary: 207 247 211;
+  --sds-color-background-positive-secondary-hover: 175 244 198;
+  --sds-color-background-positive-tertiary: 235 255 238;
+  --sds-color-background-positive-tertiary-hover: 207 247 211;
+  --sds-color-background-utilities-blanket: 0 0 0;
+  --sds-color-background-utilities-blanket-alpha: 0.698039;
+  --sds-color-background-utilities-measurement: 250 225 250;
+  --sds-color-background-utilities-overlay: 0 0 0;
+  --sds-color-background-utilities-overlay-alpha: 0.501961;
+  --sds-color-background-utilities-scrim: 255 255 255;
+  --sds-color-background-utilities-scrim-alpha: 0.8;
+  --sds-color-background-warning-default: 232 185 49;
+  --sds-color-background-warning-hover: 229 160 0;
+  --sds-color-background-warning-secondary: 255 241 194;
+  --sds-color-background-warning-tertiary: 255 251 235;
+  --sds-color-background-warning-tertiary-hover: 255 241 194;
+
+  --sds-color-black-100: 12 12 13;
+  --sds-color-black-100-alpha: 0.05098;
+  --sds-color-black-200: 12 12 13;
+  --sds-color-black-200-alpha: 0.101961;
+
+  --sds-color-border-brand-default: 44 44 44;
+  --sds-color-border-brand-secondary: 68 68 68;
+  --sds-color-border-brand-tertiary: 117 117 117;
+  --sds-color-border-danger-default: 144 11 9;
+  --sds-color-border-danger-secondary: 192 15 12;
+  --sds-color-border-danger-tertiary: 236 34 31;
+  --sds-color-border-default-default: 217 217 217;
+  --sds-color-border-default-secondary: 117 117 117;
+  --sds-color-border-default-tertiary: 56 56 56;
+  --sds-color-border-disabled-default: 179 179 179;
+  --sds-color-border-neutral-default: 48 48 48;
+  --sds-color-border-neutral-secondary: 118 118 118;
+  --sds-color-border-neutral-tertiary: 178 178 178;
+  --sds-color-border-positive-default: 2 84 45;
+  --sds-color-border-positive-secondary: 0 153 81;
+  --sds-color-border-positive-tertiary: 20 174 92;
+  --sds-color-border-utilities-swatch: 0 0 0;
+  --sds-color-border-utilities-swatch-alpha: 0.239216;
+  --sds-color-border-warning-default: 82 37 4;
+  --sds-color-border-warning-secondary: 151 81 2;
+  --sds-color-border-warning-tertiary: 191 106 2;
+
+  --sds-color-icon-brand-default: 44 44 44;
+  --sds-color-icon-brand-secondary: 68 68 68;
+  --sds-color-icon-brand-on-brand: 245 245 245;
+  --sds-color-icon-brand-on-brand-secondary: 30 30 30;
+  --sds-color-icon-brand-on-brand-tertiary: 44 44 44;
+  --sds-color-icon-danger-default: 144 11 9;
+  --sds-color-icon-danger-secondary: 192 15 12;
+  --sds-color-icon-danger-tertiary: 236 34 31;
+  --sds-color-icon-danger-on-danger: 254 233 231;
+  --sds-color-icon-danger-on-danger-secondary: 144 11 9;
+  --sds-color-icon-danger-on-danger-tertiary: 144 11 9;
+  --sds-color-icon-default-default: 30 30 30;
+  --sds-color-icon-default-secondary: 117 117 117;
+  --sds-color-icon-default-tertiary: 179 179 179;
+  --sds-color-icon-disabled-default: 179 179 179;
+  --sds-color-icon-neutral-default: 48 48 48;
+  --sds-color-icon-neutral-secondary: 90 90 90;
+  --sds-color-icon-neutral-tertiary: 118 118 118;
+  --sds-color-icon-neutral-on-neutral: 243 243 243;
+  --sds-color-icon-neutral-on-neutral-secondary: 48 48 48;
+  --sds-color-icon-neutral-on-neutral-tertiary: 67 67 67;
+  --sds-color-icon-positive-default: 2 84 45;
+  --sds-color-icon-positive-secondary: 0 153 81;
+  --sds-color-icon-positive-tertiary: 20 174 92;
+  --sds-color-icon-positive-on-positive: 235 255 238;
+  --sds-color-icon-positive-on-positive-secondary: 2 84 45;
+  --sds-color-icon-positive-on-positive-tertiary: 2 64 35;
+  --sds-color-icon-warning-default: 82 37 4;
+  --sds-color-icon-warning-secondary: 151 81 2;
+  --sds-color-icon-warning-tertiary: 191 106 2;
+  --sds-color-icon-warning-on-warning: 64 27 1;
+  --sds-color-icon-warning-on-warning-secondary: 104 45 3;
+  --sds-color-icon-warning-on-warning-tertiary: 82 37 4;
+
+  --sds-color-text-brand-default: 44 44 44;
+  --sds-color-text-brand-secondary: 68 68 68;
+  --sds-color-text-brand-tertiary: 117 117 117;
+  --sds-color-text-brand-on-brand: 245 245 245;
+  --sds-color-text-brand-on-brand-secondary: 30 30 30;
+  --sds-color-text-brand-on-brand-tertiary: 44 44 44;
+  --sds-color-text-danger-default: 144 11 9;
+  --sds-color-text-danger-secondary: 192 15 12;
+  --sds-color-text-danger-tertiary: 236 34 31;
+  --sds-color-text-danger-on-danger: 254 233 231;
+  --sds-color-text-danger-on-danger-secondary: 144 11 9;
+  --sds-color-text-danger-on-danger-tertiary: 144 11 9;
+  --sds-color-text-default-default: 30 30 30;
+  --sds-color-text-default-secondary: 117 117 117;
+  --sds-color-text-default-tertiary: 179 179 179;
+  --sds-color-text-disabled-default: 179 179 179;
+  --sds-color-text-disabled-on-disabled: 179 179 179;
+  --sds-color-text-neutral-default: 48 48 48;
+  --sds-color-text-neutral-secondary: 90 90 90;
+  --sds-color-text-neutral-tertiary: 118 118 118;
+  --sds-color-text-neutral-on-neutral: 243 243 243;
+  --sds-color-text-neutral-on-neutral-secondary: 48 48 48;
+  --sds-color-text-neutral-on-neutral-tertiary: 67 67 67;
+  --sds-color-text-positive-default: 2 84 45;
+  --sds-color-text-positive-secondary: 0 153 81;
+  --sds-color-text-positive-tertiary: 20 174 92;
+  --sds-color-text-positive-on-positive: 235 255 238;
+  --sds-color-text-positive-on-positive-secondary: 2 84 45;
+  --sds-color-text-positive-on-positive-tertiary: 2 84 45;
+  --sds-color-text-warning-default: 82 37 4;
+  --sds-color-text-warning-secondary: 151 81 2;
+  --sds-color-text-warning-tertiary: 191 106 2;
+  --sds-color-text-warning-on-warning: 64 27 1;
+  --sds-color-text-warning-on-warning-secondary: 104 45 3;
+  --sds-color-text-warning-on-warning-tertiary: 82 37 4;
+
+  /* ---- Sizes (rem) ---- */
+  --sds-size-depth-0: 0rem;
+  --sds-size-depth-025: 0.0625rem;
+  --sds-size-depth-100: 0.25rem;
+  --sds-size-depth-negative-025: -0.0625rem;
+  --sds-size-icon-small: 1.5rem;
+  --sds-size-padding-xl: 1.5rem;
+  --sds-size-radius-100: 0.25rem;
+  --sds-size-radius-200: 0.5rem;
+  --sds-size-radius-400: 1rem;
+  --sds-size-radius-full: 624.9375rem;
+  --sds-size-radius-xl: 1.5rem;
+  --sds-size-space-negative-100: -0.25rem;
+  --sds-size-space-negative-200: -0.5rem;
+  --sds-size-space-negative-300: -0.75rem;
+  --sds-size-space-negative-400: -1rem;
+  --sds-size-space-negative-600: -1.5rem;
+  --sds-size-space-100: 0.25rem;
+  --sds-size-space-200: 0.5rem;
+  --sds-size-space-300: 0.75rem;
+  --sds-size-space-400: 1rem;
+  --sds-size-space-600: 1.5rem;
+  --sds-size-space-800: 2rem;
+  --sds-size-space-1600: 4rem;
+  --sds-size-space-2400: 6rem;
+  --sds-size-space-4000: 10rem;
+  --sds-size-stroke-border: 0.0625rem;
+
+  /* ---- Typography ---- */
+  --sds-typography-body-font-family: Inter;
+  --sds-typography-body-font-style-italic: Italic;
+  --sds-typography-body-font-weight-regular: 400;
+  --sds-typography-body-font-weight-strong: 600;
+  --sds-typography-body-size-medium: 1rem;
+  --sds-typography-body-size-small: 0.875rem;
+
+  --sds-typography-code-font-family: Roboto Mono;
+  --sds-typography-code-font-weight: 400;
+  --sds-typography-code-size-base: 1rem;
+
+  --sds-typography-heading-font-family: Inter;
+  --sds-typography-heading-font-weight: 600;
+  --sds-typography-heading-size-base: 1.5rem;
+
+  --sds-typography-subheading-font-family: Inter;
+  --sds-typography-subheading-font-weight: 400;
+  --sds-typography-subheading-size-medium: 1.25rem;
+
+  --sds-typography-subtitle-font-family: Inter;
+  --sds-typography-subtitle-font-weight: 400;
+  --sds-typography-subtitle-size-base: 2rem;
+
+  --sds-typography-title-hero-font-family: Inter;
+  --sds-typography-title-hero-font-weight: 700;
+  --sds-typography-title-hero-size: 4.5rem;
+
+  --sds-typography-title-page-font-family: Inter;
+  --sds-typography-title-page-font-weight: 700;
+  --sds-typography-title-page-size-base: 3rem;
+
+  --sds-typography-family-mono: Roboto Mono;
+  --sds-typography-scale-03: 1rem;
+  --sds-typography-weight-regular: 400;
+  --sds-typography-weight-bold: 700;
+
+  /* ---- Responsive ---- */
+  --sds-responsive-device-width: 75rem;
+}
+

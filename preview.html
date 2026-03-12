@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System Preview</title>
+
+    <!-- Tokens (CSS variables) -->
+    <link rel="stylesheet" href="./theme.css" />
+
+    <!-- Tailwind Play CDN (no build tools needed) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // No custom config required; we use arbitrary values that reference CSS variables.
+      // (This keeps the page runnable without a Tailwind build step.)
+    </script>
+
+    <style>
+      /* Small convenience helpers not covered by Tailwind CDN defaults */
+      .token-bg {
+        background: rgb(var(--sds-color-background-default-default) / 1);
+        color: rgb(var(--sds-color-text-default-default) / 1);
+      }
+    </style>
+  </head>
+
+  <body class="token-bg">
+    <main class="max-w-[72rem] mx-auto p-8 space-y-10">
+      <header class="space-y-2">
+        <h1 class="text-[length:var(--sds-typography-heading-size-base)] font-semibold">
+          Design System Preview
+        </h1>
+        <p class="text-[length:var(--sds-typography-body-size-medium)] text-[rgb(var(--sds-color-text-default-secondary)/1)]">
+          이 페이지는 빌드 도구 없이(<code>preview.html</code> 더블클릭) 토큰과 컴포넌트 스타일을 확인하기 위한 프리뷰입니다.
+        </p>
+      </header>
+
+      <!-- Header -->
+      <section class="space-y-3">
+        <h2 class="text-[length:var(--sds-typography-subheading-size-medium)] font-semibold">
+          Header (Desktop mock)
+        </h2>
+
+        <div
+          class="bg-[rgb(var(--sds-color-background-default-default)/1)] border-b border-[rgb(var(--sds-color-border-default-default)/1)] flex items-center gap-6 p-8 w-[var(--sds-responsive-device-width)]"
+        >
+          <div class="shrink-0 text-[length:var(--sds-typography-body-size-medium)] font-semibold">
+            Logo
+          </div>
+          <nav class="flex-1 flex flex-wrap gap-2 justify-end items-start">
+            <span class="px-2 py-2 rounded-[var(--sds-size-radius-200)] bg-[rgb(var(--sds-color-background-brand-tertiary)/1)] text-[rgb(var(--sds-color-text-brand-on-brand-secondary)/1)]">
+              Products
+            </span>
+            <span class="px-2 py-2 rounded-[var(--sds-size-radius-200)] text-[rgb(var(--sds-color-text-default-default)/1)] hover:bg-[rgb(var(--sds-color-background-default-secondary)/1)]">
+              Solutions
+            </span>
+            <span class="px-2 py-2 rounded-[var(--sds-size-radius-200)] text-[rgb(var(--sds-color-text-default-default)/1)] hover:bg-[rgb(var(--sds-color-background-default-secondary)/1)]">
+              Community
+            </span>
+          </nav>
+          <div class="shrink-0 flex gap-3">
+            <button
+              class="bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)] border border-[rgb(var(--sds-color-border-neutral-secondary)/1)] rounded-[var(--sds-size-radius-200)] px-3 py-2 text-[rgb(var(--sds-color-text-default-default)/1)]"
+            >
+              Sign in
+            </button>
+            <button
+              class="bg-[rgb(var(--sds-color-background-brand-default)/1)] border border-[rgb(var(--sds-color-border-brand-default)/1)] rounded-[var(--sds-size-radius-200)] px-3 py-2 text-[rgb(var(--sds-color-text-brand-on-brand)/1)]"
+            >
+              Register
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Buttons -->
+      <section class="space-y-3">
+        <h2 class="text-[length:var(--sds-typography-subheading-size-medium)] font-semibold">
+          Buttons
+        </h2>
+
+        <div class="flex flex-wrap gap-3 items-center">
+          <button
+            class="h-10 px-4 rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-brand-default)/1)] bg-[rgb(var(--sds-color-background-brand-default)/1)] text-[rgb(var(--sds-color-text-brand-on-brand)/1)]"
+          >
+            Primary
+          </button>
+
+          <button
+            class="h-10 px-4 rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-neutral-secondary)/1)] bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)] text-[rgb(var(--sds-color-text-default-default)/1)]"
+          >
+            Neutral
+          </button>
+
+          <button
+            class="h-10 px-4 rounded-[var(--sds-size-radius-200)] border border-transparent bg-transparent text-[rgb(var(--sds-color-text-brand-default)/1)] hover:bg-[rgb(var(--sds-color-background-default-secondary)/1)]"
+          >
+            Subtle
+          </button>
+
+          <button
+            class="h-10 px-4 rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-danger-secondary)/1)] bg-[rgb(var(--sds-color-background-danger-default)/1)] text-[rgb(var(--sds-color-text-danger-on-danger)/1)]"
+          >
+            Danger
+          </button>
+
+          <button
+            disabled
+            class="h-10 px-4 rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-disabled-default)/1)] bg-[rgb(var(--sds-color-background-disabled-default)/1)] text-[rgb(var(--sds-color-text-disabled-on-disabled)/1)]"
+          >
+            Disabled
+          </button>
+        </div>
+      </section>
+
+      <!-- Input field -->
+      <section class="space-y-3">
+        <h2 class="text-[length:var(--sds-typography-subheading-size-medium)] font-semibold">
+          InputField
+        </h2>
+
+        <div class="space-y-6 max-w-[32rem]">
+          <div class="space-y-2">
+            <label class="block text-[rgb(var(--sds-color-text-default-default)/1)]">Label</label>
+            <div class="rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-default-default)/1)] bg-[rgb(var(--sds-color-background-default-default)/1)] px-4 py-3">
+              <input
+                class="w-full bg-transparent outline-none text-[rgb(var(--sds-color-text-default-default)/1)] placeholder:text-[rgb(var(--sds-color-text-default-tertiary)/1)]"
+                placeholder="Value"
+              />
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <label class="block text-[rgb(var(--sds-color-text-default-default)/1)]">Label</label>
+            <div class="rounded-[var(--sds-size-radius-200)] border border-[rgb(var(--sds-color-border-danger-secondary)/1)] bg-[rgb(var(--sds-color-background-default-default)/1)] px-4 py-3">
+              <input
+                class="w-full bg-transparent outline-none text-[rgb(var(--sds-color-text-default-default)/1)] placeholder:text-[rgb(var(--sds-color-text-default-tertiary)/1)]"
+                placeholder="Value"
+              />
+            </div>
+            <p class="text-[rgb(var(--sds-color-text-danger-default)/1)]">Error</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section class="space-y-3">
+        <h2 class="text-[length:var(--sds-typography-subheading-size-medium)] font-semibold">
+          Footer (Desktop mock)
+        </h2>
+
+        <div
+          class="bg-[rgb(var(--sds-color-background-default-default)/1)] border-t border-[rgb(var(--sds-color-border-default-default)/1)] flex flex-wrap gap-4 items-start px-8 pt-8 pb-16 w-[var(--sds-responsive-device-width)]"
+        >
+          <div class="min-w-[240px] w-[262px] flex flex-col gap-6">
+            <div class="text-[length:var(--sds-typography-body-size-medium)] font-semibold">Logo</div>
+            <div class="flex gap-4">
+              <span class="size-6 rounded-full bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)]"></span>
+              <span class="size-6 rounded-full bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)]"></span>
+              <span class="size-6 rounded-full bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)]"></span>
+              <span class="size-6 rounded-full bg-[rgb(var(--sds-color-background-neutral-tertiary)/1)]"></span>
+            </div>
+          </div>
+
+          <div class="w-[262px] flex flex-col gap-3">
+            <div class="pb-4">
+              <p class="font-semibold text-[rgb(var(--sds-color-text-default-default)/1)]">Use cases</p>
+            </div>
+            <a class="text-[rgb(var(--sds-color-text-default-default)/1)] hover:underline" href="#">
+              UI design
+            </a>
+            <a class="text-[rgb(var(--sds-color-text-default-default)/1)] hover:underline" href="#">
+              UX design
+            </a>
+            <a class="text-[rgb(var(--sds-color-text-default-default)/1)] hover:underline" href="#">
+              Wireframing
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+
